@@ -118,3 +118,117 @@ Link para [código de exemplo](https://gist.github.com/anonymous/8bb1c5d7e4d3e43
 
 Você pode fazer uma pequeno treinamento sobre Material Design no site do Android [aqui](https://developer.android.com/training/material/index.html). Na verdade neste site contém um treinamento completo sobre android.
 
+#Android Development For Beginners
+Thank you for signing up for the course! We look forward to working with you and hearing your feedback in our forums.
+
+Need help getting started? 
+
+Find an answer to your question in the Udacity FAQ
+Learn about different parts of the Classroom in Udacity [Introduction](https://www.udacity.com/wiki/udacityintroduction)
+**Contents**
+
+1 [Course Resources](https://www.udacity.com/wiki/ud837#course-resources)<br/>
+1.1 [Additional Documentation](https://www.udacity.com/wiki/ud837#additional-documentation)<br/>
+1.2 [Downloadable Materials](https://www.udacity.com/wiki/ud837#downloadable-materials)<br/>
+2 [Course Syllabus](https://www.udacity.com/wiki/ud837#course-syllabus)<br/>
+2.1 Lesson 1: [Building Layouts](https://www.udacity.com/wiki/ud837#lesson-1-building-layouts)<br/>
+2.2 Lesson 2: [Making an App Interactive](https://www.udacity.com/wiki/ud837#lesson-2-making-an-app-interactive)<br/>
+2.3 Lesson 3: Work with the Android Framework and [Control Flow](https://www.udacity.com/wiki/ud837#lesson-3-work-with-the-android-framework-and-control-flow)<br/>
+3 Acknowledgements
+Course Resources
+
+**Additional Documentation**
+
+[The Android XML Visualizer](http://labs.udacity.com/android-visualizer/#/android/sandbox)<br/>
+[Common Android Views Cheat-sheet](http://labs.udacity.com/images/Common-Android-Views-Cheat-Sheet.pdf)<br/>
+[Java Data Types Cheat-Sheet](http://labs.udacity.com/images/Java-Data-Types-Cheat-Sheet.pdf)<br/>
+[Layout Cheat-Sheet](http://labs.udacity.com/images/Layout-Cheat-Sheet.pdf)<br/>
+[Vocabulary Words](https://developers.google.com/android/for-all/vocab-words/)
+[Android Developers Website](http://developer.android.com/index.html)<br/>
+[The Material Design Specification](http://www.google.com/design/spec/material-design/introduction.html)<br/>
+
+**Downloadable Materials**
+
+You can download Supplemental Materials, Lesson Videos and Transcripts from Downloadables (bottom right corner of the Classroom) or from the Dashboard (first option on the navigation bar on the left hand side).
+
+The final code for the course is freely available in three Github repositories. Github is a website that facilitates sharing code online. Code on Github is organized via the Git version control system. To learn more about Git and Github, consider taking our version control course.
+
+Code for [Happy Birthday](https://github.com/udacity/Happy-Birthday)<br/>
+Code for [Just Java](https://github.com/udacity/Just-Java)<br/>
+Code for [Court Counter](https://github.com/udacity/Court-Counter)<br/>
+Course Syllabus<br/>
+
+Lesson 1: Building Layouts
+
+In this lesson you'll learn about various Views and ViewGroups used to make layouts for your Android apps. Topics include:
+
+Writing XML
+TextViews and ImageViews
+Styling your views
+Positioning your views with ViewGroups
+LinearLayout weight
+Using RelativeLayout to position views relative to each other
+Following Lesson 1 is Practice Set 1, where you will:
+
+Download Android Studio
+Make a Hello World Application and run it on your phone
+Create a Birthday Card Application
+Create your own custom card and video for the Make Your Own Card showcase!
+Happy Birthday App
+
+Lesson 2: Making an App Interactive
+
+In this lesson you'll start learning Java by creating the JustJava coffee ordering app seen below:
+
+Just Java App
+
+Topics include:
+
+Making a button click execute code
+Having the app evaluate math expressions
+Declaring, initializing and using variables
+Variable scope
+Nested layouts
+The String datatype
+Combining Strings, ints and variables with concatenation
+Following Lesson 2 is Practice Set 2, where you will:
+
+Identify incorrect variable declarations and initializations
+Determine program output
+Determine whether variables should be local or global
+Build the CourtCounter basketball scoring app seen below:
+Court Counter App
+
+Lesson 3: Work with the Android Framework and Control Flow
+
+In this lesson you'll finish the JustJava coffee ordering app by adding more coffee ordering options and nuanced control flow. You'll learn about object oriented programming so that you can harness several features of the Android Framework. Topics include:
+
+Method declaration and calling
+Parameters and return values
+An introduction to Object Oriented Programming
+Changing the attributes of your views dynamically
+Creating conditional logic using if/else statements
+Following Lesson 3 is the course's final project 5 Things. For the final project you will create an educational app that teaches the user five things. During this project you will:
+
+Plan out your app design prior to coding, based on user feedback and needs
+Take an app layout from drawing to XML code
+Create, position, and style views
+Create interactivity through button clicks and Java code
+Students enrolled in the class for pay can submit the final project for review. To learn more about the final project, click here.
+
+Acknowledgements
+
+Instructor: Katherine Kuan
+Course Developers: Kunal Chawla, Lyla Fujiwara
+Production Lead: Kagure Kabue
+Director: Anthony Veneziale
+Video Editors: Larry Madrigal, Ira Torrey, Kim Dryden, Geoff Norman
+Project Managers: Jennie Kim Eldon, Jay Harman
+QA and Student Support: Ophir Silverman, Brynn Claypoole, Jessica Lin, Jeremy Silver
+Vocab Word Glossary: Mark Meretzky, Omoju Miller, Neto Marin
+Case studies and Googlers' Montage: Liza Patnoe, Liz Cabrera, Gabe Pannell, Nilesh Bell-Gorsia, Isidoro Cosentino, Arthur Lee, Ray Tarara, Kyung Lee, Cara Barry, Michael Berwick, Anna Lena Isaksson
+Interviewees: Kirill Grouchnikov, Alice Yang, Gene Gurkoff, Richard Price, Andrew Bastawrous, Jason Titus, Shailen Tuli, Angela Navarro, Elena Kon
+Course Advisors: Natalie Villalobos, Peter Lubbers, Stuart Frye, Reto Meier, Jocelyn Becker, Laura Weitzel, Amy Sitaram, Sarah Clark
+Beta Testers: Alex Kang, Shanea King-Roberson, Dylin Martin, Sarah Tsui, Elizabeth Padilla, Katherine Miller, Melissa Powel, Melissa Daniels
+
+And a special thanks to Ben Jaffe, for building the truly awesome [Android XML Visualizer](http://labs.udacity.com/android-visualizer/#/android/sandbox) just for this course!
